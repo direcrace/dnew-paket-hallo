@@ -2,6 +2,6 @@ funktion gruss():
     gib "Hallo aus dem Paket" zurück
 funktion ende
 
-funktion addiere(a: Zahl, b: Zahl) als Zahl:
+funktion addiere(a: Zahl, b: Zahl):
     gib a + b zurück
 funktion ende
