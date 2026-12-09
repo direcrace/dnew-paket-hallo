@@ -2,7 +2,7 @@ format: 1
 name: "hallo"
 version: 1.0.0
 required-dnew: 0.1.0
-git: "https://github.com/direcrace/dnew-paket-hallo"
+git: https://github.com/direcrace/dnew-paket-hallo
 support-lang-pack: false
 core: false
 dependencies: {}
